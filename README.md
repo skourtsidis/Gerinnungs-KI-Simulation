@@ -1,5 +1,3 @@
-# Gerinnungs-KI-Simulation
-
 # GerinnungsKI – Simulation eines End-to-End-KI-Systems zur automatisierten Erstellung von Gerinnungsdiagnosen
 
 > **English abstract.** Browser-based simulation of a complete AI pipeline that turns two JSON inputs (patient history, coagulation lab values) into a German free-text diagnosis proposal. It demonstrates data ingestion and cleaning of messy laboratory data, feature engineering, retrieval of similar cases, guideline-based rules, a genuinely trained and calibrated multi-label classifier, simulated access to configurable frontier-LLM agents (parsing, report generation, verification, error analysis, prompt optimisation), evaluation and human-in-the-loop routing. All data are synthetic; all LLM calls are simulated and fully logged. University assignment, not a medical device.

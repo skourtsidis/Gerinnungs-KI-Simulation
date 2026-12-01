@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+html { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+
+/* Markdown-Dokumente */
+.prose-doc { color: #1e293b; font-size: 0.875rem; line-height: 1.65; max-width: none; }
+.prose-doc h1 { font-size: 1.5rem; font-weight: 600; margin: 0 0 1rem; letter-spacing: -0.01em; color: #0f172a; }
+.prose-doc h2 { font-size: 1.15rem; font-weight: 600; margin: 2rem 0 0.75rem; padding-top: 0.75rem; border-top: 1px solid #e2e8f0; color: #0f172a; }
+.prose-doc h3 { font-size: 1rem; font-weight: 600; margin: 1.25rem 0 0.5rem; color: #134e4a; }
+.prose-doc p { margin: 0.5rem 0 0.75rem; }
+.prose-doc ul, .prose-doc ol { margin: 0.5rem 0 0.75rem 1.4rem; }
+.prose-doc ul { list-style: disc; }
+.prose-doc ol { list-style: decimal; }
+.prose-doc li { margin: 0.2rem 0; }
+.prose-doc strong { font-weight: 600; color: #0f172a; }
+.prose-doc blockquote { border-left: 3px solid #0f766e; background: #f0fdfa; padding: 0.5rem 0.9rem; margin: 0.75rem 0; color: #134e4a; border-radius: 0 0.5rem 0.5rem 0; }
+.prose-doc code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8em; background: #f1f5f9; padding: 0.1rem 0.3rem; border-radius: 0.25rem; }
+.prose-doc pre { background: #0f172a; color: #e2e8f0; padding: 0.75rem 1rem; border-radius: 0.5rem; overflow-x: auto; margin: 0.75rem 0; font-size: 0.75rem; line-height: 1.5; }
+.prose-doc pre code { background: transparent; padding: 0; color: inherit; font-size: inherit; }
+.prose-doc table { width: 100%; border-collapse: collapse; font-size: 0.78rem; margin: 0.75rem 0 1rem; display: block; overflow-x: auto; }
+.prose-doc th, .prose-doc td { border: 1px solid #e2e8f0; padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+.prose-doc th { background: #f8fafc; font-weight: 600; }
+.prose-doc a { color: #0f766e; text-decoration: underline; }
+.prose-doc hr { border: 0; border-top: 1px solid #e2e8f0; margin: 1.5rem 0; }
